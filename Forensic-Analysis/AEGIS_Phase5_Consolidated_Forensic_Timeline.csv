@@ -1,0 +1,12 @@
+Timestamp (IST),Evidence Source,Event,Description,Confidence
+2026-12-05 19:28:19.723,Sysmon Event ID 1,Process Creation,Python executed AEGIS_Experiment2_Simulator.py,High
+2026-12-05 19:28:19,Windows Prefetch,Execution Corroboration,PYTHON.EXE last execution recorded,High
+2026-12-05 19:28:20,Simulator JSONL,FILE_READ,Finance document read,Simulator-recorded
+2026-12-05 19:28:21,Simulator JSONL,FILE_MODIFIED,Finance document harmless marker appended,Simulator-recorded
+2026-12-05 19:28:22,Simulator JSONL,FILE_RENAMED,Finance document renamed,Simulator-recorded
+2026-12-05 19:28:23-25,Simulator JSONL,HR Operations Sequence,HR file read modified and renamed,Simulator-recorded
+2026-12-05 19:28:26-28,Simulator JSONL,Operations Sequence,Operations file read modified and renamed,Simulator-recorded
+2026-12-05 19:28:29-31,Simulator JSONL,Legal Sequence,Legal file read modified and renamed,Simulator-recorded
+2026-12-05 19:28:32-34,Simulator JSONL,Management Sequence,Management file read modified and renamed,Simulator-recorded
+2026-12-05 19:28:35.215600,Windows Security 4663,File Access,AEGIS_SIMULATION_NOTE.txt accessed by Python PID 0x93c,High
+2026-12-05 19:28:35.215835,Simulator JSONL,Simulation Note Created,AEGIS_SIMULATION_NOTE.txt creation recorded,Simulator-recorded

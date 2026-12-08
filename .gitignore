@@ -1,0 +1,48 @@
+# Secrets and local environment files
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*
+secrets*
+
+# Virtual machines and disk images
+*.vmdk
+*.vdi
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.vmx
+*.nvram
+
+# Archives and large raw acquisitions
+*.zip
+*.7z
+*.rar
+*.raw
+*.dd
+*.E01
+*.mem
+*.pcap
+*.pcapng
+
+# Operating system / editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temporary and generated files
+*.tmp
+*.bak
+*.log
